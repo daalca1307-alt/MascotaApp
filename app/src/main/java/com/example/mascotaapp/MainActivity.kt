@@ -42,19 +42,19 @@ fun PantallaMascota() {
                 .fillMaxSize()
                 .padding(24.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.Top
+            verticalArrangement = Arrangement.Center
         ) {
             Text(
-                text = "Dobbie",
+                text = "Molly",
                 fontSize = 48.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color.White,
+                color = Color.Black,
                 modifier = Modifier.padding(bottom = 16.dp)
             )
             Text(
-                text = "Un Schnauzer ya viejo pero energético, aun con años por vivir y mucho territorio que marcar",
+                text = "¿Puedes darme la patita Molly?",
                 fontSize = 20.sp,
-                color = Color.White,
+                color = Color.Black,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )
